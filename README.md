@@ -4,6 +4,19 @@ A complete, high-performance native Windows Desktop Application to manage and sp
 
 ---
 
+## 📸 Application Screenshots
+
+### 📊 Dashboard Overview
+![Dashboard](screenshots/Dashboard.png)
+
+### 🍱 Add Daily Entry & Live Share Breakdown
+![Add Daily Entry](screenshots/Daily_Entry.png)
+
+### 📅 Monthly Expense Report
+![Monthly Report](screenshots/Monthly_Report.png)
+
+---
+
 ## 🌟 Key Features & Requirements
 
 - ❌ **No Browsers / No Web Frameworks / No Terminals**: Runs as a native Windows desktop program with no console window.
@@ -41,6 +54,10 @@ Tiffin_Hisab/
 │   └── generate_icons.py
 ├── installer/
 │   └── installer.iss
+├── screenshots/
+│   ├── Dashboard.png
+│   ├── Daily_Entry.png
+│   └── Monthly_Report.png
 ├── src/
 │   ├── database/
 │   │   └── connection.py
