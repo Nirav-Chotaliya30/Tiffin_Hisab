@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller & Build outputs
+build/
+dist/
+installer_output/
+*.manifest
+*.spec.bak
+
+# Local Database & Environment
+data/
+*.db
+*.bak
+*.sqlite3
+
+# Environment
+.venv/
+env/
+venv/
+ENV/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.log
